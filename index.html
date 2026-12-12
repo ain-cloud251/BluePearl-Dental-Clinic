@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Administrator sign-in for the BluePearl Dental Clinic management portal."><title>Admin Login | BluePearl Dental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-shell">
+    <section class="login-visual">
+      <div class="brand brand-light"><span class="brand-mark">✦</span><span>BluePearl Dental</span></div>
+      <div class="login-message"><span class="eyebrow light-eyebrow">CARE FOR EVERY SMILE</span><h1>A healthier smile starts here.</h1><p>Simple, convenient dental appointment management for patients and clinic staff.</p></div>
+      <div class="visual-footer">Professional dental care, made easier.</div>
+    </section>
+    <section class="login-form-wrap">
+      <div class="login-form">
+        <div class="brand brand-dark"><span class="brand-mark">✦</span><span>BluePearl Dental</span></div>
+        <span class="eyebrow">WELCOME BACK</span><h2>Sign in to your account</h2><p class="muted">Enter your administrator login details to access the clinic management portal.</p>
+        <form id="loginForm">
+          <input type="hidden" id="role" value="admin">
+          <label class="form-label" for="email">Email address</label>
+          <input class="form-control mb-3" id="email" type="email" placeholder="Enter your email" required>
+          <label class="form-label" for="password">Password</label>
+          <input class="form-control mb-2" id="password" type="password" placeholder="Enter your password" required>
+          <div id="loginError" class="form-error" role="alert"></div>
+          <button class="btn btn-primary w-100 mt-3" type="submit">Sign In <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="demo-box"><strong>Demo login details</strong><br>Admin: admin@gmail.com / admin123</div>
+        <p class="small muted mt-4 mb-0">Administrator access only. This is a demonstration account for an academic prototype.</p>
+      </div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body></html>
