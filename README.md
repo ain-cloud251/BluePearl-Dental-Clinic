@@ -2,7 +2,7 @@
 
 ## 1. Project Description
 
-BluePearl Dental Clinic Management System is a web-based application prototype developed to support the administrative operations of a dental clinic. The system provides an integrated interface for administrators to monitor clinic activities and manage appointment information, patient records, dentist details, and dental services.
+BluePearl Dental Clinic Management System is a web-based application prototype developed to support the administrative operations of a dental clinic. The system provides an integrated interface for administrators to monitor clinic activities and manage appointment information, patient records, dentist details and dental services.
 
 The application is designed with a user-friendly interface and responsive layout to support access through desktop and mobile devices. It demonstrates the application of front-end web development technologies and data visualisation techniques.
 
@@ -12,7 +12,7 @@ The system provides the following administrative features:
 
 - **Administrator Authentication:** Provides an administrator login interface with validation and error feedback for invalid credentials.
 - **Dashboard:** Presents an overview of clinic activities through summary information and an appointment-status chart.
-- **Appointment Management:** Displays appointment records and allows administrators to search, filter, and update appointment statuses.
+- **Appointment Management:** Displays appointment records and allows administrators to search, filter and update appointment statuses.
 - **Patient Records:** Presents patient information and related appointment history in a structured data table.
 - **Dentist Directory:** Displays information about the dentists listed in the clinic system.
 - **Dental Services:** Presents the dental services and corresponding information available in the prototype.
